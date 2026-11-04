@@ -1,0 +1,40 @@
+/* rogue-tables — table styling only */
+
+.markdown-rendered table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.markdown-rendered table {
+  --table-border-width: 1px;
+  --table-border-color: var(--background-modifier-border);
+  --table-row-alt-background: var(--background-primary-alt);
+  --table-row-background-hover: var(--background-modifier-hover);
+  --table-header-background: var(--interactive-accent);
+  --table-header-color: var(--text-on-accent);
+  --table-white-space: normal;
+  --table-text-size: var(--font-ui-medium);
+}
+
+.markdown-rendered table th,
+.markdown-rendered table td {
+  padding: 10px 14px;
+}
+
+.markdown-rendered thead th {
+  font-weight: 600;
+  /* prevent alt-row color from bleeding into header — keep solid accent */
+  background: var(--table-header-background) !important;
+  background-color: var(--table-header-background) !important;
+}
+
+/* override any nth-child alt striping on header cells */
+.markdown-rendered thead th:nth-child(even),
+.markdown-rendered thead th:nth-child(odd),
+.markdown-rendered thead tr:nth-child(even) th,
+.markdown-rendered thead tr:nth-child(odd) th {
+  background: var(--table-header-background) !important;
+}

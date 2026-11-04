@@ -1,0 +1,13 @@
+/* rogue-bg — background overrides (both modes)
+   Primary theme inherits warm-brown system backgrounds.
+   Dark: neutral dark gray for cleaner dark mode.
+   Light: neutral near-white for cleaner light mode.
+   Edit the hex values below to taste. */
+
+.theme-dark {
+  --background-primary: #1A1A1A;   /* main editor/note area */
+}
+
+.theme-light {
+  --background-primary: #FFFFFF;   /* main editor/note area — pure white */
+}

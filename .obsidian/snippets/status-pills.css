@@ -1,0 +1,40 @@
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12em 0.65em;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0.8em;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.status-pill.not-started {
+  background: rgba(59, 130, 246, 0.16);
+  border-color: rgba(59, 130, 246, 0.35);
+  color: rgb(37, 99, 235);
+}
+
+.status-pill.in-progress {
+  background: rgba(245, 158, 11, 0.16);
+  border-color: rgba(245, 158, 11, 0.35);
+  color: rgb(180, 83, 9);
+}
+
+.status-pill.done {
+  background: rgba(34, 197, 94, 0.16);
+  border-color: rgba(34, 197, 94, 0.35);
+  color: rgb(21, 128, 61);
+}
+
+.status-pill.archived {
+  background: rgba(239, 68, 68, 0.16);
+  border-color: rgba(239, 68, 68, 0.35);
+  color: rgb(185, 28, 28);
+}
+
+.theme-dark .status-pill.not-started { color: rgb(147, 197, 253); }
+.theme-dark .status-pill.in-progress { color: rgb(253, 186, 116); }
+.theme-dark .status-pill.done { color: rgb(134, 239, 172); }
+.theme-dark .status-pill.archived { color: rgb(252, 165, 165); }

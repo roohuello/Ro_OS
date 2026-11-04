@@ -1,0 +1,465 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [
+      "TiZoomScan"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": true,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "inline",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "none",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "Profile.md": {
+    "iconName": "TiUserCircle",
+    "iconColor": "#936639"
+  },
+  "Timeline.md": {
+    "iconName": "TiCalendar",
+    "iconColor": "#936639"
+  },
+  "Notes.md": {
+    "iconName": "TiListCheck",
+    "iconColor": "#936639"
+  },
+  "Academics": {
+    "iconName": "TiSchool",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters": {
+    "iconName": "TiZoomScan",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Bachelors Degree.md": {
+    "iconName": "TiCertificate",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Research": {
+    "iconName": "TiMicroscope",
+    "iconColor": "#a855f7"
+  },
+  "Career": {
+    "iconName": "TiBriefcase",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Credentials": {
+    "iconName": "TiBadge",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Credentials/Certifications.md": {
+    "iconName": "TiRosette",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Credentials/Eligibility.md": {
+    "iconName": "TiId",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt": {
+    "iconName": "TiTarget",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Work Roadmap.md": {
+    "iconName": "TiMap",
+    "iconColor": "#f59e0b"
+  },
+  "Lifestyle": {
+    "iconName": "TiLeaf",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Health": {
+    "iconName": "TiHeart",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Fashion": {
+    "iconName": "TiShirt",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Travel": {
+    "iconName": "TiPlane",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Ciudadanía": {
+    "iconName": "TiFlag3",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Finance": {
+    "iconName": "TiWallet",
+    "iconColor": "#22c55e"
+  },
+  "Skills/Projects": {
+    "iconName": "TiRocket",
+    "iconColor": "#38bdf8"
+  },
+  "Skills": {
+    "iconName": "TiBolt",
+    "iconColor": "#38bdf8"
+  },
+  "Skills/Learning Roadmap.md": {
+    "iconName": "TiRoute",
+    "iconColor": "#38bdf8"
+  },
+  "Skills/Tech Stack.md": {
+    "iconName": "TiStack2",
+    "iconColor": "#38bdf8"
+  },
+  "WorkOS.md": {
+    "iconName": "TiBriefcase",
+    "iconColor": "#f59e0b"
+  },
+  "Career North Star.md": {
+    "iconName": "TiTarget",
+    "iconColor": "#f59e0b"
+  },
+  "Operating Framework.md": {
+    "iconName": "TiListCheck",
+    "iconColor": "#38bdf8"
+  },
+  "Goals Scorecard.base": {
+    "iconName": "TiTarget",
+    "iconColor": "#38bdf8"
+  },
+  "Networking Map.base": {
+    "iconName": "TiUserCircle",
+    "iconColor": "#9d4edd"
+  },
+  "Impact Log.base": {
+    "iconName": "TiListCheck",
+    "iconColor": "#14b8a6"
+  },
+  "Promotion Readiness.base": {
+    "iconName": "TiAward",
+    "iconColor": "#f59e0b"
+  },
+  "Capability Tracker.base": {
+    "iconName": "TiBolt",
+    "iconColor": "#38bdf8"
+  },
+  "Project Monitor.base": {
+    "iconName": "TiRocket",
+    "iconColor": "#14b8a6"
+  },
+  "Skills/_Skills.md": {
+    "iconName": "TiBolt",
+    "iconColor": "#38bdf8"
+  },
+  "Todos.md": {
+    "iconName": "TiCheckbox",
+    "iconColor": "#936639"
+  },
+  "Academics/_Academics.md": {
+    "iconName": "TiSchool",
+    "iconColor": "#a855f7"
+  },
+  "Career/_Career.md": {
+    "iconName": "TiBriefcase",
+    "iconColor": "#f59e0b"
+  },
+  "Lifestyle/_Lifestyle.md": {
+    "iconName": "TiLeaf",
+    "iconColor": "#22c55e"
+  },
+  "Academics/Masters/_Masters.md": {
+    "iconName": "TiZoomScan",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/English Language Test.md": {
+    "iconName": "TiLanguage",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Erasmus Mundus.md": {
+    "iconName": "TiWorld",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Scholarships.md": {
+    "iconName": "TiAward",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree": {
+    "iconName": "TiDeviceLaptop",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/_Online Degree.md": {
+    "iconName": "TiDeviceLaptop",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/ASU-MCS Courses.md": {
+    "iconName": "TiTable",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/ASU-MCS Plan.md": {
+    "iconName": "TiFileText",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/Application Prep.md": {
+    "iconName": "TiClipboardCheck",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/BU-MSCSAI Plan.md": {
+    "iconName": "TiFileCode",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/BU-MSEnAI Plan.md": {
+    "iconName": "TiBrain",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/BU-MSSwEAI Plan.md": {
+    "iconName": "TiCode",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/CUBoulder-MSAI Plan.md": {
+    "iconName": "TiMountain",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/GT-OMSCS Courses.md": {
+    "iconName": "TiListDetails",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/GT-OMSCS Plan.md": {
+    "iconName": "TiRoute",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/Purdue-MSAI Plan.md": {
+    "iconName": "TiBuilding",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/Selection Criteria.md": {
+    "iconName": "TiListCheck",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/US Degrees.md": {
+    "iconName": "TiFlag",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Masters/Online Degree/UTAustin-MSAI Plan.md": {
+    "iconName": "TiBuildingSkyscraper",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Research/_Research.md": {
+    "iconName": "TiMicroscope",
+    "iconColor": "#a855f7"
+  },
+  "Academics/Research/Journal Finders.md": {
+    "iconName": "TiSearch",
+    "iconColor": "#a855f7"
+  },
+  "Career/Credentials/_Credentials.md": {
+    "iconName": "TiBadge",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Experience": {
+    "iconName": "TiSitemap",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Experience/_Experience.md": {
+    "iconName": "TiSitemap",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Externships": {
+    "iconName": "TiRocket",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Externships/_Externships.md": {
+    "iconName": "TiRocket",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Externships/Pfizer AI-Powered Document Intelligence.md": {
+    "iconName": "TiFlask",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Externships/Wayfair n8n AI Agent Engineering.md": {
+    "iconName": "TiBrandOpenai",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/_Job Hunt.md": {
+    "iconName": "TiTarget",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Companies.md": {
+    "iconName": "TiBuildingStore",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Job Platforms.md": {
+    "iconName": "TiWorldWww",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Documents": {
+    "iconName": "TiFiles",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Documents/_Documents.md": {
+    "iconName": "TiFiles",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Documents/Cover Letter.md": {
+    "iconName": "TiMail",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Documents/Resume.md": {
+    "iconName": "TiFileCv",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Freelance": {
+    "iconName": "TiDeviceLaptopOff",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Freelance/_Freelance.md": {
+    "iconName": "TiDeviceLaptopOff",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Freelance/Notes.md": {
+    "iconName": "TiNote",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Freelance/Pricing.md": {
+    "iconName": "TiCurrencyDollar",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Freelance/Projects.md": {
+    "iconName": "TiLayoutGrid",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Freelance/VA Prep.md": {
+    "iconName": "TiUserCheck",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Freelance/Workflow Checklist.md": {
+    "iconName": "TiChecklist",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Interview Prep": {
+    "iconName": "TiMicrophone",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Interview Prep/_Interview Prep.md": {
+    "iconName": "TiMicrophone",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Interview Prep/Behavioral Questions.md": {
+    "iconName": "TiMessageChatbot",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Interview Prep/CUPA-DSC Notes.md": {
+    "iconName": "TiNotebook",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Prospects": {
+    "iconName": "TiTelescope",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Prospects/_Prospects.md": {
+    "iconName": "TiTelescope",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Job Hunt/Prospects/WTW AI Developer (Taguig).md": {
+    "iconName": "TiMapPin",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Experience/CUP&A/CUP&A Delivery Support Coor..md": {
+    "iconName": "TiBuildingFactory",
+    "iconColor": "#f59e0b"
+  },
+  "Career/Experience/CUP&A": {
+    "iconName": "TiBuildingBank",
+    "iconColor": "#f59e0b"
+  },
+  "Lifestyle/Ciudadanía/_Ciudadanía.md": {
+    "iconName": "TiFlag3",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Fashion/_Fashion.md": {
+    "iconName": "TiShirt",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Finance/_Finance.md": {
+    "iconName": "TiWallet",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Health/_Health.md": {
+    "iconName": "TiHeart",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Travel/_Travel.md": {
+    "iconName": "TiPlane",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Laptop Buying.md": {
+    "iconName": "TiDeviceDesktop",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Ciudadanía/Apostille Process.md": {
+    "iconName": "TiFileCertificate",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Ciudadanía/Citizenship Roadmap.md": {
+    "iconName": "TiRoute2",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Ciudadanía/Spain DN Visa.md": {
+    "iconName": "TiIdBadge",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Fashion/Capsule Wardrobe.md": {
+    "iconName": "TiHanger",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Fashion/Scent Profile.md": {
+    "iconName": "TiSpray",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Finance/Credit Cards.md": {
+    "iconName": "TiCreditCard",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Finance/Debts.md": {
+    "iconName": "TiReceipt",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Finance/Savings.md": {
+    "iconName": "TiPigMoney",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Health/Skin Care.md": {
+    "iconName": "TiDroplet",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Health/Weight Care.md": {
+    "iconName": "TiScale",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Health/Dental Care.md": {
+    "iconName": "TiDental",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Travel/Plane Transportation.md": {
+    "iconName": "TiPlaneDeparture",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Travel/Schengen Visa.md": {
+    "iconName": "TiGlobe",
+    "iconColor": "#22c55e"
+  },
+  "Lifestyle/Inventory.md": {
+    "iconName": "TiPackage",
+    "iconColor": "#22c55e"
+  }
+}

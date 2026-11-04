@@ -1,0 +1,18 @@
+{
+  "theme": "system",
+  "baseFontSizeAction": true,
+  "showViewHeader": true,
+  "cssTheme": "Things",
+  "accentColor": "#854c0f",
+  "enabledCssSnippets": [
+    "rogue",
+    "rogue-tables",
+    "rogue-dark-bg",
+    "status-pills"
+  ],
+  "baseFontSize": 15,
+  "nativeMenus": false,
+  "interfaceFontFamily": "Inter",
+  "textFontFamily": "Inter",
+  "monospaceFontFamily": "Cascadia Code"
+}

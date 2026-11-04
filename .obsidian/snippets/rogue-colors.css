@@ -1,0 +1,56 @@
+/* rogue-colors — headings, H2 underline, bold/italic (Primary overrides) */
+
+ /* ── Headings — distinct colors per level (overrides Primary defaults) ──
+   Primary sets all h1–h6 to the same off-white in dark mode. This overrides
+   the Style Settings vars --h1-color … --h6-color so each level is distinct.
+   Edit the hex values below to taste.
+   ------------------------------------------------------------------------ */
+.theme-dark {
+  --h1-color: #E6738F; /* reddish pink — H1 (unused) */
+  --h2-color: #E6738F; /* reddish pink — H2 */
+  --h3-color: #5CC8D6; /* cyan — shifted from H2 */
+  --h4-color: #B8A0E8; /* lavender — shifted from H3 */
+  --h5-color: #7ED6A8; /* mint — shifted from H4 */
+  --h6-color: #FF9B8A; /* coral — shifted from H5 */
+}
+
+.theme-light {
+  --h1-color: #9B2C4A; /* dark reddish pink (unused) */
+  --h2-color: #9B2C4A; /* dark reddish pink — H2 */
+  --h3-color: #0E7490; /* dark cyan — shifted from H2 */
+  --h4-color: #6D28D9; /* purple — shifted from H3 */
+  --h5-color: #047857; /* emerald — shifted from H4 */
+  --h6-color: #B91C1C; /* brick red — shifted from H5 */
+}
+
+/* Ensure both Reading and Live Preview use the vars */
+.markdown-rendered h1, .cm-header-1 { color: var(--h1-color) !important; }
+.markdown-rendered h2, .cm-header-2 { color: var(--h2-color) !important; }
+.markdown-rendered h3, .cm-header-3 { color: var(--h3-color) !important; }
+.markdown-rendered h4, .cm-header-4 { color: var(--h4-color) !important; }
+.markdown-rendered h5, .cm-header-5 { color: var(--h5-color) !important; }
+.markdown-rendered h6, .cm-header-6 { color: var(--h6-color) !important; }
+
+/* ── H2 GitHub-style underline ── */
+.markdown-rendered h2 {
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding-bottom: 0.3em;
+  margin-bottom: 0.6em;
+}
+/* Live Preview: underline the whole H2 line */
+.HyperMD-header-2 {
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding-bottom: 0.25em;
+}
+
+/* ── Bold / Italic — no red hues (eye-friendly) ── */
+.theme-dark {
+  --bold-color: #EAD07A; /* mid gold — between H2 gold and pale */
+  --italic-color: #82AAFF; /* periwinkle blue */
+  --bold-italic-color: #EAD07A;
+}
+.theme-light {
+  --bold-color: #5C3A00; /* deep amber-brown — darker for light mode contrast */
+  --italic-color: #2B6CB0; /* muted blue */
+  --bold-italic-color: #5C3A00;
+}

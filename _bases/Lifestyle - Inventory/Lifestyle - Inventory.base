@@ -1,0 +1,226 @@
+filters:
+  and:
+    - file.hasTag("inventory/row")
+    - note.database == "Inventory"
+    - file.inFolder("_bases/Lifestyle - Inventory")
+views:
+  - type: table
+    name: Inventory
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: Category
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Electronics
+    filters:
+      and:
+        - Category == "Electronics"
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Power & Cables
+    filters:
+      and:
+        - Category == "Power & Cables"
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Travel
+    filters:
+      and:
+        - Category == "Travel"
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Kitchen
+    filters:
+      and:
+        - Category == "Kitchen"
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Bathroom
+    filters:
+      and:
+        - Category == "Bathroom"
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Room
+    filters:
+      and:
+        - Category == "Room"
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Underwear
+    filters:
+      and:
+        - Category == "Underwear"
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Footwear
+    filters:
+      and:
+        - Category == "Footwear"
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Accessories
+    filters:
+      and:
+        - Category == "Accessories"
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Outerwear
+    filters:
+      and:
+        - Category == "Outerwear"
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Bottoms
+    filters:
+      and:
+        - Category == "Bottoms"
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Tops
+    filters:
+      and:
+        - Category == "Tops"
+    order:
+      - file.name
+      - Item
+      - Category
+      - Qty
+      - Size
+      - Color
+      - Status
+      - Link
+    sort:
+      - property: file.name
+        direction: ASC

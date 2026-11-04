@@ -1,0 +1,248 @@
+{
+  "main": {
+    "id": "111e36df51531c33",
+    "type": "split",
+    "children": [
+      {
+        "id": "c397316a6464a4ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc4e33f48114fa7f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Lifestyle/Inventory.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Inventory"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f2682ba1d8c769e5",
+    "type": "split",
+    "children": [
+      {
+        "id": "836c93f6f9adda78",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f5c2e48a2c158e9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cba4e66f170c07a6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "dc5c2b6212b4aa0d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 251.48756790161133
+  },
+  "right": {
+    "id": "11ab7de87ad1fc44",
+    "type": "split",
+    "children": [
+      {
+        "id": "be8256aabe761b27",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3dfb05ab3bbdf2e4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Lifestyle/Inventory.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "7c06cb6278dd91cb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Research/SCS.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from SCS"
+            }
+          },
+          {
+            "id": "82276dcfdf96ebdd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c5b669df6cc327f5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "eb5910afb666ff21",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Academics/Masters/Online/BU-MSCSAI Plan.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "d8b696ffa43890fb",
+            "type": "leaf",
+            "state": {
+              "type": "journal-view:b9f3a1c2-0d4e-4f6a-8b1c-2d3e4f5a6b7c",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "journal-view:b9f3a1c2-0d4e-4f6a-8b1c-2d3e4f5a6b7c"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 292.7235107421875
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "callout-manager:Insert Callout": false
+    }
+  },
+  "active": "bc4e33f48114fa7f",
+  "lastOpenFiles": [
+    "_bases/Lifestyle - Inventory/Lifestyle - Inventory.base",
+    "_bases/Lifestyle - Inventory/MacBook Pro 14 M4 Pro (12C CPU, 24GB, 512GB).md",
+    "Lifestyle/Inventory.md",
+    "Lifestyle/Inventory/_Inventory.md",
+    "_bases/Lifestyle - Inventory/iPhone 13.md",
+    "_bases/Lifestyle - Inventory/Universal Travel Adapter.md",
+    "_bases/Lifestyle - Inventory/Uniqlo Unisex Flannel Long Sleeve Shirt.md",
+    "_bases/Lifestyle - Inventory/Uniqlo Supima Cotton Crew Neck T-Shirt (2).md",
+    "_bases/Lifestyle - Inventory/Uniqlo Supima Cotton Crew Neck T-Shirt (1).md",
+    "_bases/Lifestyle - Inventory/Unifit UB001 Crew Neck T-Shirt (2).md",
+    "_bases/Lifestyle - Inventory/Unifit UB001 Crew Neck T-Shirt (1).md",
+    "_bases/Lifestyle - Inventory/UGREEN PB561 10000mAh 20W.md",
+    "_bases/Lifestyle - Inventory/UGREEN Nexode 65W (2C+1A).md",
+    "_bases/Lifestyle - Inventory/UGREEN Lightbuds Pro.md",
+    "_bases/Lifestyle - Inventory/UGREEN FineTrack Smart Finder.md",
+    "_bases/Lifestyle - Inventory/UGREEN CM512.md",
+    "_bases/Lifestyle - Inventory/Smasher Struer.md",
+    "_bases/Lifestyle - Inventory/Smasher Roper.md",
+    "_bases/Lifestyle - Inventory/Smasher Jinu.md",
+    "_bases/Lifestyle - Inventory/Sleep Mask.md",
+    "_bases/Lifestyle - Inventory/Simplus GTJH022.md",
+    "_bases/Lifestyle - Inventory/Shower Caddy.md",
+    "_bases/Lifestyle - Inventory/Shigetsu GOJO Bag.md",
+    "_bases/Lifestyle - Inventory/Samsung Galaxy Tab S9 FE.md",
+    "_bases/Lifestyle - Inventory/Rusty Lopez Vincent Loafers.md",
+    "_bases/Lifestyle - Inventory/Reversible Leather Belt.md",
+    "_bases/Lifestyle - Inventory",
+    "_bases",
+    "Bases/Lifestyle - Inventory/Lifestyle - Inventory.base",
+    "Bases/Lifestyle - Inventory",
+    "Bases",
+    "Lifestyle/Inventory/Inventory.base",
+    "Lifestyle/Inventory/Boxer Briefs.jpg",
+    "Lifestyle/Inventory/Cap.jpg",
+    "Lifestyle/Inventory/Jacquard Polo.jpg",
+    "Lifestyle/Inventory/Watch.jpg",
+    "Lifestyle/Inventory/USB-C Hub.jpg",
+    "Lifestyle/Inventory/Tumbler.webp",
+    "Lifestyle/Inventory/Trouser Pants (4).webp",
+    "Lifestyle/Inventory/Trouser Pants (3).webp",
+    "Lifestyle/Inventory/Trouser Pants (2).webp",
+    "Lifestyle/Inventory/Trouser Pants (1).webp",
+    "Lifestyle/Travel",
+    "Lifestyle/Inventory",
+    "Lifestyle/Health",
+    "WorkOS.canvas",
+    "Untitled.canvas"
+  ]
+}

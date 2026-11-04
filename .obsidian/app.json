@@ -1,0 +1,16 @@
+{
+  "promptDelete": false,
+  "showInlineTitle": false,
+  "defaultViewMode": "preview",
+  "propertiesInDocument": "visible",
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "2",
+    "downscalePercent": 100
+  },
+  "readableLineLength": false,
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": true
+}
